@@ -2,7 +2,7 @@
 
 * Test against ruby 4.1 and 4.0
 * Drop ruby 3.2 from test matrix (EOL)
-* Update simplecov to 1.4
+* Update simplecov to 1.3+
 
 
 # 0.5.0 / 2026-04-04
