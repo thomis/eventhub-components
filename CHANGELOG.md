@@ -1,3 +1,7 @@
+# 0.6.0 / 2026-12-27
+
+* Update logstash-logger to 2.0 (requires ruby >= 3.3)
+
 # 0.5.1 / 2026-12-27
 
 * Test against ruby 4.1 and 4.0
